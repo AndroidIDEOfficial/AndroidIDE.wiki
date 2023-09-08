@@ -18,7 +18,7 @@ This wiki provides information about building the [AndroidIDE](https://github.co
 
 Apart from the projects that are hosted under the GitHub organisation, AndroidIDE also uses other projects. Some of them are listed below.
 
-- [sora-editor](https://github.com/Rosemoe/sora-editor) - A cool and optimized editor for Android.
+- [sora-editor](https://github.com/Rosemoe/sora-editor) - A multifunctional Android code editor library.
 - [AOSP](https://cs.android.com) - AndroidIDE uses projects from the Android Open Source Project.
   - [aaptcompiler*](https://github.com/AndroidIDEOfficial/AndroidIDE/tree/dev/subprojects/aaptcompiler) - for parsing and analyzing XML sources in Android modules.
   - [layoutlib-api*](https://github.com/AndroidIDEOfficial/AndroidIDE/tree/dev/subprojects/layoutlib-api) - The layoutlib API (required by aaptcompiler).
