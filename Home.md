@@ -51,7 +51,7 @@ AndroidIDE is translated into 10+ languages, thanks to all the [Crowdin contribu
 
 ## Help & Support
 
-- [Telegram group](https://t.me/androidide_discussions) - You can join the Telegram group to discuss bugs, features and sugesstions.
+- [Telegram group](https://t.me/androidide_discussions) - You can join the Telegram group to discuss bugs, features and suggestions.
 - [Telegram channel](https://t.me/AndroidIDEOfficial) - Join the channel to get latest updates about AndroidIDE.
 
 If you have any questions or need assistance with the contribution process, please don't hesitate to reach out. We value your commitment to open source and look forward to collaborating with you.
