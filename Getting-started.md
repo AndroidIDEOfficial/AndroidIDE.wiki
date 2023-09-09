@@ -65,3 +65,9 @@ function gradlew {
 
 export -f gradlew
 ```
+
+Then, from the project's root directory, you can execute the script like this :
+
+```bash
+gradlew <tasks>
+```
