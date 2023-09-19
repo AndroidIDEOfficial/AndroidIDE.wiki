@@ -4,11 +4,17 @@ The AndroidIDE version numbers are incremented automatically based on the commit
 
 ## Basics
 
-AndroidDIDE uses [semantic versioning](https://semver.org/). The version numbers are automatically incremented by Nyx based on the type of [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/). Specifically :
+AndroidIDE uses [semantic versioning](https://semver.org/). The version numbers are automatically incremented by Nyx based on the type of [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) and previous release. Specifically :
 
 - `fix` commits increment the PATCH version number.
 - `feat` commits increment the MINOR version number.
 - ANY type of commit with a `BREAKING CHANGE` update the MAJOR version number.
+
+For example, if the previous release's version name was `v2.5.3-beta` and then the new version will be:
+
+- `v3.0.0-beta` - if at least one commit has a `BREAKING CHANGE`.
+- `v2.6.0-beta` - if there are no breaking changes and least one commit has type `feat`.
+- `v2.5.4-beta` - if there are no breaking changes, no `feat` commits and at least one commit has type `fix`.
 
 ## Version name format
 
