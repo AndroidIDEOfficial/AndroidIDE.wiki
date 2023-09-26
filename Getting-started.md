@@ -26,6 +26,12 @@ git clone https://github.com/AndroidIDEOfficial/AndroidIDE.git
 
 Once the repository has been cloned, open the project in Android Studio and start exploring! No extra configuration is required.
 
+### Branches
+
+The default (mainline) branch is `dev`. If you want to propose a change, the pull request must be made to the `dev` branch.
+
+Whenever we want to release a new version, the changes are merged into the `main`. When the workflow runs on the `main` branch, it creates and publishes a new AndroidIDE release.
+
 ### Setting up the signing key
 
 For security reasons, the signing key for AndroidIDE is not shared publicly.
